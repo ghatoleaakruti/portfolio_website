@@ -45,6 +45,25 @@ export default function Home() {
       githubLink: "https://github.com/ghatoleaakruti/tesla_trading_strategy",
     },
     {
+      title: "Decentralized Token Analytics Dashboard",
+      description:
+        "Modular, autonomous analytics system tracking 50+ ERC-20 tokens with agentic workflows, processing 100+ API requests/hour using FastAPI and AWS serverless architecture.",
+      detailedDescription:
+        "A comprehensive decentralized token analytics platform built in Boston, MA (April 2024) that leverages agentic AI workflows for autonomous cryptocurrency monitoring and analysis. The system provides real-time intelligence on ERC-20 tokens through a scalable serverless architecture. Key features include:\n\n- Built a modular, autonomous analytics system tracking 50+ ERC-20 tokens, processing 100+ API requests/hour with agentic workflows\n- Developed scalable REST APIs using FastAPI and deployed via AWS Lambda + API Gateway, achieving 99.9% uptime and zero-downtime updates\n- Provisioned infrastructure with Terraform, automating serverless deployments and eliminating manual errors across environments\n- Designed event-driven pipelines and CI/CD with GitHub Actions, enabling dynamic ingestion and agent-triggered API responses\n- Integrated a secure, optional React frontend (hosted on S3) for interactive token intelligence and agent monitoring\n- Utilized CoinGecko and Etherscan APIs for comprehensive blockchain data aggregation\n- Implemented DynamoDB for high-performance data storage and retrieval",
+      technologies: [
+        "Python",
+        "FastAPI",
+        "AWS Lambda",
+        "API Gateway",
+        "DynamoDB",
+        "Terraform",
+        "GitHub Actions",
+        "React",
+      ],
+      icon: <Bitcoin className="h-12 w-12 text-taupe-600" />,
+      githubLink: "https://github.com/ghatoleaakruti",
+    },
+    {
       title: "Healthcare Management System",
       description:
         "SQL stored procedures for patient records, staff schedules, and administrative tasks with column-level encryption and Power BI dashboards.",
@@ -577,33 +596,33 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
-                  <h3 className="text-xl font-bold text-brown-800">AI Research and Development Intern</h3>
+                  <h3 className="text-xl font-bold text-brown-800">R&D Intern - AI Copilot, CAD & Cloud Automation</h3>
                   <p className="text-brown-600">Foundation EGI, Boston, MA (Hybrid)</p>
                 </div>
                 <p className="text-brown-500 mt-1 md:mt-0">Jul 2025 – Present</p>
               </div>
               <ul className="text-brown-600 list-disc pl-5 space-y-1">
                 <li>
-                  Developing AI-powered copilot solutions that bridge design and manufacturing workflows through
-                  intelligent automation.
+                  Built and deployed Python-based NX Open automation scripts that reduced manual CAD data verification
+                  time by 40%, improving workflow reliability for AI Copilot integration.
                 </li>
                 <li>
-                  Building synthetic data generation pipelines for training machine learning models on engineering
-                  workflows.
+                  Engineered augmented synthetic datasets using Siemens NX, boosting model training diversity by 3x and
+                  enhancing Copilot performance in edge-case design scenarios.
                 </li>
                 <li>
-                  Implementing cloud-based AI pipelines and data workflows using Google Cloud Platform and modern MLOps
-                  practices.
+                  Managed cloud-based AI pipelines on Google Cloud, automating data workflows and reducing pipeline
+                  execution times by 25% using optimized storage and parallel processing.
                 </li>
                 <li>
-                  Conducting research on data interoperability standards and semantic understanding for AI-driven
-                  engineering processes.
+                  Researched agentic AI integration and PMI/CAD interoperability, contributing to a modular AI
+                  architecture that improved engineering data interpretation accuracy by 15% in prototype evaluations.
                 </li>
               </ul>
               <div className="mt-3">
                 <span className="text-sm text-brown-500 font-medium">Skills: </span>
                 <span className="text-sm text-brown-600">
-                  AI/ML, Intelligent Agents, Google Cloud, Synthetic Data Generation, Automation, Python
+                  AI/ML, Intelligent Agents, Google Cloud, Synthetic Data Generation, Automation, Python, Siemens NX
                 </span>
               </div>
             </div>
@@ -759,12 +778,25 @@ export default function Home() {
                 <p className="text-brown-500 mt-1 md:mt-0">Feb 2025 – Present</p>
               </div>
               <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>Representing graduate students' interests and concerns in university governance.</li>
                 <li>
-                  Participating in policy discussions and decision-making processes affecting graduate student life.
+                  Serving in the Programs and Operations department, contributing to enhancing graduate student
+                  experience through strategic event planning, financial oversight, and cross-functional collaboration.
                 </li>
                 <li>
-                  Advocating for improved resources, services, and support systems for the graduate student community.
+                  Led the planning and execution of the "Pawsitive Vibes Only" wellness event, coordinating with
+                  university departments to deliver mental health support activities and student engagement initiatives.
+                </li>
+                <li>
+                  Managed event budgets and prepared detailed expense reports, ensuring alignment with university
+                  reimbursement and compliance procedures.
+                </li>
+                <li>
+                  Supported large-scale community events including Career Week and the Masquerade Ball, assisting with
+                  logistics, communications, and on-ground execution.
+                </li>
+                <li>
+                  Collaborated with fellow senators to represent student interests, provide feedback on academic
+                  initiatives, and support resource allocation discussions in governance meetings.
                 </li>
               </ul>
             </div>
