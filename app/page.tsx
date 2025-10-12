@@ -84,16 +84,6 @@ export default function Home() {
       githubLink: "https://github.com/ghatoleaakruti/Mean_Reversion_Strategy",
     },
     {
-      title: "Crypto Portfolio Optimizer (DeFiQuant)",
-      description:
-        "Decentralized portfolio optimizer using Python, Rust, and Solidity with DAO-based governance and ML-based strategy selection.",
-      detailedDescription:
-        "DeFiQuant is an innovative decentralized portfolio optimizer that combines traditional finance principles with blockchain technology. The system uses Python for data analysis, Rust for performance-critical components, and Solidity for smart contract implementation. Notable features include:\n\n- DAO-based governance allowing stakeholders to vote on strategy parameters\n- Machine learning algorithms for optimal strategy selection based on market conditions\n- Integration with multiple DeFi protocols for liquidity provision and yield farming\n- Risk management system with automatic portfolio rebalancing\n- On-chain execution of trades with gas optimization\n- Comprehensive analytics dashboard for performance monitoring",
-      technologies: ["Python", "Rust", "Solidity", "ML"],
-      icon: <Bitcoin className="h-12 w-12 text-taupe-600" />,
-      githubLink: "https://github.com/ghatoleaakruti",
-    },
-    {
       title: "AI-Enabled Quadruped Robot",
       description:
         "6 DOF quadruped robot using AutoCAD and MATLAB with gait control systems and OpenAI-based simulation.",
@@ -704,7 +694,7 @@ export default function Home() {
                 <p className="text-brown-500 mt-1 md:mt-0">Jan 2021 – Feb 2021</p>
               </div>
               <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>Actively participated in the development and enhancement of the Paathshala website.</li>
+                <li>Actively participated in the development and enhancement of the Paathshaala website.</li>
                 <li>Leveraged WordPress to design and build engaging and user-friendly web pages.</li>
                 <li>Collaborated with the web development team to implement responsive design principles.</li>
                 <li>Gained hands-on experience in customizing WordPress themes, plugins, and widgets.</li>
