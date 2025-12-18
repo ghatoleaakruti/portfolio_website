@@ -789,6 +789,11 @@ export default function Home() {
                   initiatives, and support resource allocation discussions in governance meetings.
                 </li>
               </ul>
+              <div className="mt-4 pt-4 border-t border-brown-300">
+                <p className="text-brown-700">
+                  <strong>Achievements:</strong> Senator of the Month (OCT 2025)
+                </p>
+              </div>
             </div>
 
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
