@@ -21,7 +21,6 @@ import {
   Database,
   LineChart,
   Bitcoin,
-  Bot,
   Heart,
   ExternalLink,
 } from "lucide-react"
@@ -40,28 +39,19 @@ export default function Home() {
         "End-to-end quantitative trading strategy for Tesla using Python with regression and ensemble models, achieving superior Sharpe ratio and lowest drawdown compared to benchmarks.",
       detailedDescription:
         "A comprehensive quantitative trading strategy developed for Tesla (TSLA) stock as part of Data Science Engineering Methods & Tools course at Northeastern University. Key features include:\n\n- Built end-to-end trading strategy using Python with multiple regression models and ensemble methods\n- Engineered 50+ financial features including technical indicators, macroeconomic factors, and sentiment analysis\n- Applied PCA and statistical feature selection to optimize model interpretability\n- Implemented trading execution with position sizing, risk management, and volatility adaptation\n- Achieved superior Sharpe ratio and lowest maximum drawdown compared to benchmarks",
-      technologies: ["Python", "Machine Learning", "Financial Modeling", "PCA", "NewsAPI", "TextBlob"],
+      technologies: ["Python", "Pandas", "NumPy", "Scikit-Learn", "Feature Engineering", "Machine Learning"],
       icon: <LineChart className="h-12 w-12 text-taupe-600" />,
       githubLink: "https://github.com/ghatoleaakruti/tesla_trading_strategy",
     },
     {
-      title: "Decentralized Token Analytics Dashboard",
+      title: "Decentralized Token Analytics Dashboard (In Progress)",
       description:
-        "Modular, autonomous analytics system tracking 50+ ERC-20 tokens with agentic workflows, processing 100+ API requests/hour using FastAPI and AWS serverless architecture.",
+        "Modular backend analytics system tracking ERC-20 tokens with agentic workflows, built using FastAPI and AWS serverless architecture. Expected completion May 2026.",
       detailedDescription:
-        "A comprehensive decentralized token analytics platform built in Boston, MA (April 2024) that leverages agentic AI workflows for autonomous cryptocurrency monitoring and analysis. The system provides real-time intelligence on ERC-20 tokens through a scalable serverless architecture. Key features include:\n\n- Built a modular, autonomous analytics system tracking 50+ ERC-20 tokens, processing 100+ API requests/hour with agentic workflows\n- Developed scalable REST APIs using FastAPI and deployed via AWS Lambda + API Gateway, achieving 99.9% uptime and zero-downtime updates\n- Provisioned infrastructure with Terraform, automating serverless deployments and eliminating manual errors across environments\n- Designed event-driven pipelines and CI/CD with GitHub Actions, enabling dynamic ingestion and agent-triggered API responses\n- Integrated a secure, optional React frontend (hosted on S3) for interactive token intelligence and agent monitoring\n- Utilized CoinGecko and Etherscan APIs for comprehensive blockchain data aggregation\n- Implemented DynamoDB for high-performance data storage and retrieval",
-      technologies: [
-        "Python",
-        "FastAPI",
-        "AWS Lambda",
-        "API Gateway",
-        "DynamoDB",
-        "Terraform",
-        "GitHub Actions",
-        "React",
-      ],
+        "A comprehensive decentralized token analytics platform currently in active development. The system provides real-time intelligence on ERC-20 tokens through a scalable serverless architecture. Key features include:\n\n- Building a modular, autonomous analytics system tracking 50+ ERC-20 tokens with agentic workflows\n- Developing scalable REST APIs using FastAPI deployed via AWS Lambda + API Gateway\n- Provisioning infrastructure with Terraform for automated serverless deployments\n- Designing event-driven pipelines and CI/CD with GitHub Actions\n- Integrating secure React frontend for interactive token intelligence and agent monitoring",
+      technologies: ["Python", "FastAPI", "AWS Lambda", "API Gateway", "DynamoDB", "Terraform", "GitHub Actions"],
       icon: <Bitcoin className="h-12 w-12 text-taupe-600" />,
-      githubLink: "https://github.com/ghatoleaakruti",
+      githubLink: null,
     },
     {
       title: "Healthcare Management System",
@@ -79,19 +69,9 @@ export default function Home() {
         "Quantitative trading strategy using Bollinger Bands and Z-score thresholds, achieving a Sharpe Ratio of 1.8.",
       detailedDescription:
         "A sophisticated quantitative trading strategy implemented on S&P 500 stocks using mean reversion principles. The strategy leverages Bollinger Bands and Z-score thresholds to identify trading opportunities when prices deviate significantly from their historical means. Key achievements include:\n\n- Achieved a Sharpe Ratio of 1.8, indicating strong risk-adjusted returns\n- Implemented backtesting framework to validate strategy performance\n- Developed risk management protocols to limit drawdowns\n- Created automated execution system for trade entries and exits\n- Incorporated market regime detection to adapt to changing market conditions\n- Utilized statistical analysis to optimize parameter selection",
-      technologies: ["Python", "Finance", "DeFi", "Smart Contracts"],
+      technologies: ["Python", "Pandas", "NumPy", "Statistical Analysis", "Backtesting", "Data Visualization"],
       icon: <LineChart className="h-12 w-12 text-taupe-600" />,
       githubLink: "https://github.com/ghatoleaakruti/Mean_Reversion_Strategy",
-    },
-    {
-      title: "AI-Enabled Quadruped Robot",
-      description:
-        "6 DOF quadruped robot using AutoCAD and MATLAB with gait control systems and OpenAI-based simulation.",
-      detailedDescription:
-        "An advanced quadruped robot with 6 degrees of freedom per leg, designed and implemented using AutoCAD for mechanical design and MATLAB for control systems. The robot incorporates AI-based decision making for navigation and obstacle avoidance. Key components include:\n\n- Detailed mechanical design using AutoCAD with 3D printed components\n- Sophisticated gait control systems implemented in MATLAB\n- OpenAI-based simulation environment for testing and training\n- Sensor fusion for environmental awareness and mapping\n- Real-time control system with feedback loops for stability\n- Energy-efficient locomotion algorithms for extended operation\n- Computer vision integration for object recognition",
-      technologies: ["AutoCAD", "MATLAB", "OpenAI", "3D Printing"],
-      icon: <Bot className="h-12 w-12 text-taupe-600" />,
-      githubLink: "https://github.com/ghatoleaakruti",
     },
     {
       title: "Cross Border Organ Donation System",
@@ -106,13 +86,11 @@ export default function Home() {
 
   // Skills data
   const skills = {
-    aiml: ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "Reinforcement Learning", "AI Agents"],
-    languages: ["Python", "Java", "C++", "SQL", "Rust", "Solidity", "JavaScript"],
-    frameworks: ["TensorFlow", "PyTorch", "Scikit-learn", "Flask", "Spring Boot", "Git", "Docker"],
-    cloud: ["Google Cloud Platform", "AWS", "Azure", "Heroku", "MLOps", "CI/CD"],
-    databases: ["MySQL", "PostgreSQL", "MongoDB", "Firebase", "BigQuery"],
-    dataAnalysis: ["Pandas", "NumPy", "XGBoost", "Tableau", "Power BI", "Seaborn", "Matplotlib"],
-    blockchain: ["Smart Contracts", "DAO Integration", "DeFi Architecture", "Web3"],
+    languages: ["Python", "C++", "Java", "SQL", "R"],
+    backend: ["FastAPI", "REST APIs", "Object-Oriented Programming"],
+    cloud: ["AWS", "GCP", "Terraform", "Docker", "CI/CD", "Azure SQL"],
+    data: ["PostgreSQL", "MySQL", "Microsoft SQL Server", "MongoDB", "Database Design", "Pandas", "NumPy", "Scikit-Learn"],
+    tools: ["Git", "Agile", "GitHub Actions", "Packer"],
   }
 
   // Certifications data
@@ -166,148 +144,10 @@ export default function Home() {
       category: "Programming",
     },
     {
-      title: "Beautiful C++14: STL Algorithms",
-      provider: "Pluralsight",
-      date: "August 2023",
-      category: "Programming",
-    },
-    {
-      title: "Beautiful C++17: Updating Legacy Code",
-      provider: "Pluralsight",
-      date: "August 2023",
-      category: "Programming",
-    },
-    {
-      title: "Design Patterns in C++20: Creational",
-      provider: "Pluralsight",
-      date: "August 2023",
-      category: "Programming",
-    },
-    {
-      title: "Practical C++14 and C++17 Features",
-      provider: "Pluralsight",
-      date: "August 2023",
-      category: "Programming",
-    },
-    {
-      title: "The Essentials of COM",
-      provider: "Pluralsight",
-      date: "August 2023",
-      category: "Programming",
-    },
-    {
-      title: "Visual Studio 2022 Playbook",
-      provider: "Pluralsight",
-      date: "August 2023",
-      category: "Tools",
-    },
-    {
-      title: "C++ Fundamentals Including C++17",
-      provider: "Pluralsight",
-      date: "July 2023",
-      category: "Programming",
-    },
-    {
-      title: "Learn to Program with C++17",
-      provider: "Pluralsight",
-      date: "July 2023",
-      category: "Programming",
-    },
-    {
-      title: "Reading Legacy C++",
-      provider: "Pluralsight",
-      date: "July 2023",
-      category: "Programming",
-    },
-    {
-      title: "Ask Questions to Make Data-Driven Decisions",
-      provider: "Google",
-      date: "February 2022",
-      category: "Data Analytics",
-    },
-    {
-      title: "Foundations: Data, Data, Data Everywhere",
-      provider: "Google",
-      date: "January 2022",
-      category: "Data Analytics",
-    },
-    {
-      title: "Learn Linux From Scratch",
-      provider: "Udemy",
-      date: "November 2021",
-      category: "Operating Systems",
-    },
-    {
       title: "Complete Introduction to C++ Programming",
       provider: "Udemy",
       date: "April 2021",
       category: "Programming",
-    },
-    {
-      title: "Python in Data Science",
-      provider: "Udemy",
-      date: "March 2021",
-      category: "Data Science",
-    },
-    {
-      title: "Data Structures and Algorithms in Java",
-      provider: "Udemy",
-      date: "October 2020",
-      category: "Programming",
-    },
-    {
-      title: "Java Programming Certificate",
-      provider: "MyCaptain",
-      date: "July 2020",
-      category: "Programming",
-    },
-    {
-      title: "Ethical Hacking",
-      provider: "Azure Skynet Solutions Pvt. Ltd",
-      date: "June 2020",
-      category: "Cybersecurity",
-    },
-    {
-      title: "Introduction to Programming Using Python",
-      provider: "MyCaptain",
-      date: "June 2020",
-      category: "Programming",
-    },
-    {
-      title: "C Programming Certificate",
-      provider: "MyCaptain",
-      date: "January 2020",
-      category: "Programming",
-    },
-    {
-      title: "Data Analysis with Tableau",
-      provider: "Edureka",
-      date: "",
-      category: "Data Analytics",
-    },
-    {
-      title: "Data Analytics in Excel",
-      provider: "Simplilearn",
-      date: "",
-      category: "Data Analytics",
-    },
-    {
-      title: "R Programming for Statistical Computing",
-      provider: "freeCodeCamp",
-      date: "",
-      category: "Data Science",
-    },
-    {
-      title: "SAS for Data Analytics",
-      provider: "freeCodeCamp",
-      date: "",
-      category: "Data Analytics",
-    },
-    {
-      title: "Statistics and Probability",
-      provider: "freeCodeCamp",
-      date: "",
-      category: "Data Science",
     },
   ]
 
@@ -396,13 +236,12 @@ export default function Home() {
             </span>
           </h1>
           <p className="text-lg md:text-xl max-w-2xl mb-6 text-brown-600">
-            Software Developer | Data Analyst | AI/ML Researcher
+            Software Engineer | Python · C++ · Cloud Systems | MS Information Systems @ Northeastern
           </p>
           <p className="text-md md:text-lg max-w-2xl mb-10 text-brown-600">
-            Software developer and AI researcher specializing in intelligent agents, machine learning systems, and
-            automation. Currently developing AI-powered copilot solutions and synthetic data generation pipelines for
-            manufacturing workflows. Passionate about building scalable data-driven applications and deploying
-            innovative AI solutions in real-world scenarios.
+            MS Information Systems student at Northeastern, building backend systems at the intersection of software 
+            engineering, cloud infrastructure, and applied AI. Previously shipped production features in Siemens Solid Edge 
+            and built AI Copilot automation pipelines at Foundation EGI. 3 years post-graduation work authorization.
           </p>
           <div className="flex flex-wrap gap-4">
             <Button className="rounded-full bg-taupe-500 hover:bg-taupe-600 text-white">2+ Years Experience</Button>
@@ -444,7 +283,7 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-10 items-center">
             <div className="relative aspect-square max-w-md mx-auto md:mx-0 overflow-hidden rounded-lg shadow-md">
               <Image
-                src="/images/profile-photo.png"
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_0191-dYkrwd9tlgdqStypPyU6gmjHCLcceM.jpeg"
                 alt="Aakruti Ghatole"
                 width={400}
                 height={400}
@@ -456,20 +295,21 @@ export default function Home() {
               <h2 className="text-4xl font-bold mb-6 text-brown-800">About Me</h2>
               <div className="space-y-4 text-brown-600">
                 <p>
-                  I am a software developer and AI researcher with a strong focus on building intelligent systems and
-                  autonomous agents. My work spans machine learning, automation workflows, and scalable AI-driven
-                  solutions across healthcare, finance, and engineering domains.
+                  I'm a software engineer and MS Information Systems student at Northeastern University, Boston, with a 
+                  background that sits at an unusual intersection — mechanical engineering, enterprise CAD software, and 
+                  cloud-native backend systems.
                 </p>
                 <p>
-                  I hold a Bachelor's degree in Mechanical Engineering and am currently pursuing my MS in Information
-                  Systems at Northeastern University. My research interests lie at the intersection of AI agents,
-                  machine learning pipelines, synthetic data generation, and cloud-based intelligent systems. I'm
-                  passionate about developing AI copilots that enhance human productivity and automate complex
-                  engineering workflows.
+                  I spent two years at Siemens Digital Industries Software shipping production features and automated 
+                  testing infrastructure for Solid Edge, a CAD product used by engineers worldwide. At Foundation EGI, 
+                  I built Python-based CAD automation tools using NX Open, managed cloud data pipelines on Google Cloud, 
+                  and contributed to a prototype AI Copilot system for engineering design workflows.
                 </p>
                 <p>
-                  I thrive in collaborative environments, applying computational thinking and structured problem-solving
-                  to create innovative solutions that bridge the gap between research and practical applications.
+                  Right now I'm building cloud-native backend infrastructure on AWS using Terraform, deepening my system 
+                  design fundamentals, and exploring open source contribution through GSoC 2026 with FreeCAD. I'm looking 
+                  for full-time Backend Software Engineer or Data Engineer roles starting August–December 2026, with 3 years 
+                  of post-graduation work authorization.
                 </p>
               </div>
 
@@ -482,32 +322,24 @@ export default function Home() {
                     </h3>
                     <div className="space-y-3">
                       <div>
-                        <h4 className="font-medium">AI/ML & Research</h4>
-                        <p className="text-sm text-brown-600">{skills.aiml.join(", ")}</p>
+                        <h4 className="font-medium">Languages</h4>
+                        <p className="text-sm text-brown-600">{skills.languages.join(" · ")}</p>
                       </div>
                       <div>
-                        <h4 className="font-medium">Programming Languages</h4>
-                        <p className="text-sm text-brown-600">{skills.languages.join(", ")}</p>
+                        <h4 className="font-medium">Backend & APIs</h4>
+                        <p className="text-sm text-brown-600">{skills.backend.join(" · ")}</p>
                       </div>
                       <div>
-                        <h4 className="font-medium">Frameworks & Libraries</h4>
-                        <p className="text-sm text-brown-600">{skills.frameworks.join(", ")}</p>
+                        <h4 className="font-medium">Cloud & Infrastructure</h4>
+                        <p className="text-sm text-brown-600">{skills.cloud.join(" · ")}</p>
                       </div>
                       <div>
-                        <h4 className="font-medium">Cloud & DevOps</h4>
-                        <p className="text-sm text-brown-600">{skills.cloud.join(", ")}</p>
+                        <h4 className="font-medium">Data & Databases</h4>
+                        <p className="text-sm text-brown-600">{skills.data.join(" · ")}</p>
                       </div>
                       <div>
-                        <h4 className="font-medium">Data Science & Analytics</h4>
-                        <p className="text-sm text-brown-600">{skills.dataAnalysis.join(", ")}</p>
-                      </div>
-                      <div>
-                        <h4 className="font-medium">Databases</h4>
-                        <p className="text-sm text-brown-600">{skills.databases.join(", ")}</p>
-                      </div>
-                      <div>
-                        <h4 className="font-medium">Blockchain & Web3</h4>
-                        <p className="text-sm text-brown-600">{skills.blockchain.join(", ")}</p>
+                        <h4 className="font-medium">Tools & DevOps</h4>
+                        <p className="text-sm text-brown-600">{skills.tools.join(" · ")}</p>
                       </div>
                     </div>
                   </div>
@@ -528,7 +360,7 @@ export default function Home() {
                             Courses: Application Development in Java, Database Management in SQL, Data Structures and
                             Algorithms, Financial Modelling
                           </li>
-                          <li>Graduate Student Government Senator (Feb 2026 – Present)</li>
+                          <li>Graduate Student Government Senator (Feb 2025 – Present)</li>
                         </ul>
                       </div>
                       <div>
@@ -552,7 +384,6 @@ export default function Home() {
                     </h3>
                     <div className="space-y-3">
                       <div>
-                        <h4 className="font-medium">Recent Certifications</h4>
                         <div className="space-y-2">
                           <div className="text-sm">
                             <span className="font-medium">Google Data Analytics Professional Certificate</span>
@@ -561,10 +392,6 @@ export default function Home() {
                           <div className="text-sm">
                             <span className="font-medium">Advanced C++ Programming</span>
                             <span className="text-brown-500"> - Pluralsight & LinkedIn (2023)</span>
-                          </div>
-                          <div className="text-sm">
-                            <span className="font-medium">Data Science & Analytics</span>
-                            <span className="text-brown-500"> - Multiple Platforms (2020-2022)</span>
                           </div>
                         </div>
                         <p className="text-xs text-brown-500 mt-2">
@@ -586,10 +413,10 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
-                  <h3 className="text-xl font-bold text-brown-800">R&D Intern - AI Copilot, CAD & Cloud Automation</h3>
+                  <h3 className="text-xl font-bold text-brown-800">AI Research and Development Intern</h3>
                   <p className="text-brown-600">Foundation EGI, Boston, MA (Hybrid)</p>
                 </div>
-                <p className="text-brown-500 mt-1 md:mt-0">Jul 2025 – Present</p>
+                <p className="text-brown-500 mt-1 md:mt-0">Jul 2025 – Dec 2025</p>
               </div>
               <ul className="text-brown-600 list-disc pl-5 space-y-1">
                 <li>
@@ -598,11 +425,11 @@ export default function Home() {
                 </li>
                 <li>
                   Engineered augmented synthetic datasets using Siemens NX, boosting model training diversity by 3x and
-                  enhancing Copilot performance in edge-case design scenarios.
+                  enhancing Copilot performance on edge-case engineering design scenarios.
                 </li>
                 <li>
                   Managed cloud-based AI pipelines on Google Cloud, automating data workflows and reducing pipeline
-                  execution times by 25% using optimized storage and parallel processing.
+                  execution times by 25% through optimized storage and parallel processing.
                 </li>
                 <li>
                   Researched agentic AI integration and PMI/CAD interoperability, contributing to a modular AI
@@ -612,7 +439,7 @@ export default function Home() {
               <div className="mt-3">
                 <span className="text-sm text-brown-500 font-medium">Skills: </span>
                 <span className="text-sm text-brown-600">
-                  AI/ML, Intelligent Agents, Google Cloud, Synthetic Data Generation, Automation, Python, Siemens NX
+                  Python, Google Cloud, AI/ML, Automation, Synthetic Data Generation
                 </span>
               </div>
             </div>
@@ -626,14 +453,25 @@ export default function Home() {
                 <p className="text-brown-500 mt-1 md:mt-0">Dec 2023 – Aug 2024</p>
               </div>
               <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>Enhanced engineering software environments with new features and improvements.</li>
-                <li>Resolved customer-reported bugs and issues reported through QA testing.</li>
-                <li>Developed and implemented automated testing procedures for new features and bug fixes.</li>
-                <li>Volunteered for the Family Day event in 2024, focusing on organization and management.</li>
+                <li>
+                  Implemented new features within the Function Configuration Framework (FCF) in C++, enhancing Solid Edge 
+                  Draft and Part environments with a 20% increase in responsiveness and usability.
+                </li>
+                <li>
+                  Reduced QA and customer-reported issues by 15% by resolving bugs across core UI components, maintaining 
+                  product reliability across release cycles.
+                </li>
+                <li>
+                  Designed and executed automated test cases, reducing manual QA time by 25% and accelerating release cycles.
+                </li>
+                <li>
+                  Took ownership of both feature development and quality assurance within the same release cycle, shipping 
+                  reliable software consistently.
+                </li>
               </ul>
               <div className="mt-3">
                 <span className="text-sm text-brown-500 font-medium">Skills: </span>
-                <span className="text-sm text-brown-600">C++, Software Development, Automation Testing</span>
+                <span className="text-sm text-brown-600">C++, COM, Software Development, Automated Testing, Agile</span>
               </div>
             </div>
 
@@ -646,110 +484,32 @@ export default function Home() {
                 <p className="text-brown-500 mt-1 md:mt-0">Jul 2022 – Dec 2023</p>
               </div>
               <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>Collaborated with team TMinus 1 on reducing and solving customer PRs and QA tested defects.</li>
-                <li>Implemented new features in the UI and backend for engineering software.</li>
-                <li>Added automated testing procedures to avoid complications and regressions.</li>
-                <li>Researched and prototyped for upcoming features.</li>
                 <li>
-                  Studied and worked in Agile methodologies using C++ programming language for implementing features and
-                  fixing issues.
+                  Collaborated with team TMinus 1 on resolving customer-reported PRs and QA-tested defects, reducing issues 
+                  by 15% across sprint cycles.
+                </li>
+                <li>
+                  Implemented the Feature Control Frame Auxiliary Frame Indicator feature end-to-end across UI and backend 
+                  in C++, shipping a named customer-facing enhancement to a live product.
+                </li>
+                <li>
+                  Designed automated testing procedures to prevent regressions across releases, improving test coverage and 
+                  supporting faster releases.
+                </li>
+                <li>
+                  Researched and prototyped upcoming Solid Edge features, contributing to the product roadmap through 
+                  technical exploration.
+                </li>
+                <li>
+                  Worked within Agile development workflows across sprint planning, iterative delivery, and cross-functional 
+                  collaboration.
                 </li>
               </ul>
               <div className="mt-3">
                 <span className="text-sm text-brown-500 font-medium">Skills: </span>
                 <span className="text-sm text-brown-600">
-                  Agile Methodologies, Object-Oriented Programming (OOP), C++
+                  Agile Methodologies, Object-Oriented Programming (OOP), C++, COM
                 </span>
-              </div>
-            </div>
-
-            <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-              <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
-                <div>
-                  <h3 className="text-xl font-bold text-brown-800">Data Science Intern</h3>
-                  <p className="text-brown-600">Technocolabs Software (Remote)</p>
-                </div>
-                <p className="text-brown-500 mt-1 md:mt-0">Jun 2021 – Jul 2021</p>
-              </div>
-              <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>Worked with a team of 8 interns on "Stock market prediction using sentiment analysis" project.</li>
-                <li>
-                  Performed cleaning and exploratory analysis of news datasets, conducting sentiment analysis on
-                  financial data.
-                </li>
-                <li>
-                  Created a deep learning model to predict stock prices based on news article headlines and
-                  opening/closing prices.
-                </li>
-                <li>Developed webpage using HTML, CSS and deployed using Flask and Heroku.</li>
-              </ul>
-            </div>
-
-            <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-              <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
-                <div>
-                  <h3 className="text-xl font-bold text-brown-800">Web Development Intern</h3>
-                  <p className="text-brown-600">Paathshaala (Remote)</p>
-                </div>
-                <p className="text-brown-500 mt-1 md:mt-0">Jan 2021 – Feb 2021</p>
-              </div>
-              <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>Actively participated in the development and enhancement of the Paathshaala website.</li>
-                <li>Leveraged WordPress to design and build engaging and user-friendly web pages.</li>
-                <li>Collaborated with the web development team to implement responsive design principles.</li>
-                <li>Gained hands-on experience in customizing WordPress themes, plugins, and widgets.</li>
-              </ul>
-            </div>
-
-            <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-              <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
-                <div>
-                  <h3 className="text-xl font-bold text-brown-800">Student Intern</h3>
-                  <p className="text-brown-600">MasterJi</p>
-                </div>
-                <p className="text-brown-500 mt-1 md:mt-0">Oct 2020 – Dec 2020</p>
-              </div>
-              <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>Worked as a technical-cum-non technical intern with manager on data creation and management.</li>
-                <li>Managed data on Google Cloud Firebase interface for client applications.</li>
-                <li>Developed Android applications using Android Studio for vendor use.</li>
-                <li>Performed non-technical work including blog writing, PR creation, and data entry.</li>
-              </ul>
-            </div>
-
-            <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-              <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
-                <div>
-                  <h3 className="text-xl font-bold text-brown-800">Leadership Roles</h3>
-                  <p className="text-brown-600">Youth India Foundation</p>
-                </div>
-                <p className="text-brown-500 mt-1 md:mt-0">Jul 2020 – Mar 2021</p>
-              </div>
-              <div className="space-y-3">
-                <div>
-                  <h4 className="font-medium text-brown-700">
-                    Assistant National Event Planning Team (Jan 2021 – Mar 2021)
-                  </h4>
-                  <ul className="text-brown-600 list-disc pl-5 text-sm">
-                    <li>Coordinated planning and execution of events on a national level.</li>
-                  </ul>
-                </div>
-                <div>
-                  <h4 className="font-medium text-brown-700">
-                    Vice President Maharashtra Outreach (Dec 2020 – Jan 2021)
-                  </h4>
-                  <ul className="text-brown-600 list-disc pl-5 text-sm">
-                    <li>Approached colleges in Maharashtra to promote foundation goals and gain new participants.</li>
-                    <li>Managed selection, onboarding, and team allocation of new joiners.</li>
-                  </ul>
-                </div>
-                <div>
-                  <h4 className="font-medium text-brown-700">Management Team Head (Oct 2020 – Dec 2020)</h4>
-                  <ul className="text-brown-600 list-disc pl-5 text-sm">
-                    <li>Coordinated with team members for smooth planning and execution of events.</li>
-                    <li>Assisted in searching for sponsors and participants for events.</li>
-                  </ul>
-                </div>
               </div>
             </div>
           </div>
@@ -762,36 +522,31 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
-                  <h3 className="text-xl font-bold text-brown-800">Senator</h3>
-                  <p className="text-brown-600">Graduate Student Government, Northeastern University</p>
+                  <h3 className="text-xl font-bold text-brown-800">Senator, Programs & Operations</h3>
+                  <p className="text-brown-600">Graduate Student Government — Northeastern University</p>
                 </div>
                 <p className="text-brown-500 mt-1 md:mt-0">Feb 2025 – Present</p>
               </div>
+              <p className="text-brown-600 mb-3">
+                Serving as a Programs & Operations Senator, contributing to graduate student community building through event planning, operational support, and campus governance at Northeastern University.
+              </p>
               <ul className="text-brown-600 list-disc pl-5 space-y-1">
                 <li>
-                  Serving in the Programs and Operations department, contributing to enhancing graduate student
-                  experience through strategic event planning, financial oversight, and cross-functional collaboration.
+                  Coordinated and supported 7+ GSG events including Five Minute Mixer, Graduate Masquerade, Pawsitive Vibes Only, Career Week, Fall Brunch, Murder Mystery, and Impact Symposium — spanning networking, wellness, and professional development
                 </li>
                 <li>
-                  Led the planning and execution of the "Pawsitive Vibes Only" wellness event, coordinating with
-                  university departments to deliver mental health support activities and student engagement initiatives.
+                  Led planning and execution of large-scale events, managing logistics, outreach, cross-team communication, and on-site coordination for 100+ graduate students
                 </li>
                 <li>
-                  Managed event budgets and prepared detailed expense reports, ensuring alignment with university
-                  reimbursement and compliance procedures.
+                  Contributed to GSG governance by interviewing and selecting prospective senators for Spring 2026 recruitment cycle
                 </li>
                 <li>
-                  Supported large-scale community events including Career Week and the Masquerade Ball, assisting with
-                  logistics, communications, and on-ground execution.
-                </li>
-                <li>
-                  Collaborated with fellow senators to represent student interests, provide feedback on academic
-                  initiatives, and support resource allocation discussions in governance meetings.
+                  Managed expense reports, reimbursements, and budget tracking across multiple campus events ensuring compliance with university finance policies
                 </li>
               </ul>
               <div className="mt-4 pt-4 border-t border-brown-300">
                 <p className="text-brown-700">
-                  <strong>Achievements:</strong> Senator of the Month (OCT 2025)
+                  <strong>Recognized as Senator of the Month — October 2025</strong> for active participation and leadership in graduate student initiatives
                 </p>
               </div>
             </div>
@@ -819,7 +574,9 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
-                  <h3 className="text-xl font-bold text-brown-800">Siemens Mainstream Engineering Family Day</h3>
+                  <h3 className="text-xl font-bold text-brown-800">
+                    Siemens Mainstream Engineering Family Day Event 2023
+                  </h3>
                   <p className="text-brown-600">Siemens Digital Industries Software</p>
                 </div>
                 <p className="text-brown-500 mt-1 md:mt-0">Dec 2022 – Feb 2023</p>
@@ -837,25 +594,14 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
-                  <h3 className="text-xl font-bold text-brown-800">Cyclothon Event</h3>
-                  <p className="text-brown-600">MKSSS Cummins College of Engineering for Women</p>
+                  <h3 className="text-xl font-bold text-brown-800">Leadership Volunteer</h3>
+                  <p className="text-brown-600">Youth India Foundation</p>
                 </div>
-                <p className="text-brown-500 mt-1 md:mt-0">Mar 2022 – Apr 2022</p>
+                <p className="text-brown-500 mt-1 md:mt-0">Jul 2020 – Mar 2021</p>
               </div>
-              <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>
-                  Took the lead in organizing and executing the cyclothon event as part of the technical fest at Cummins
-                  College of Engineering for Women.
-                </li>
-                <li>
-                  Oversaw the management of volunteers and participants, ensuring their involvement and coordination
-                  before and during the event.
-                </li>
-                <li>
-                  Managed the procurement of necessary materials for the event, liaising with vendors and college
-                  committees to acquire the required supplies.
-                </li>
-              </ul>
+              <p className="text-brown-600">
+                Served in multiple leadership roles including Assistant National Event Planning Team and Vice President of Maharashtra Outreach, coordinating statewide college outreach across 50+ institutions and supporting national-level event planning and execution.
+              </p>
             </div>
           </div>
         </section>
@@ -867,82 +613,72 @@ export default function Home() {
             {projects.map((project, index) => (
               <Dialog key={index}>
                 <DialogTrigger asChild>
-                  <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg overflow-hidden shadow-md hover:transform hover:scale-105 transition-transform duration-300 cursor-pointer">
-                    <div className="p-6 flex flex-col items-center">
-                      <div className="mb-4 bg-cream-300/50 p-6 rounded-full">{project.icon}</div>
-                      <h3 className="text-xl font-bold mb-2 text-brown-800 text-center">{project.title}</h3>
-                      <p className="text-brown-600 mb-4 text-center">{project.description}</p>
-                      <div className="flex flex-wrap gap-2 justify-center mb-4">
-                        {project.technologies.map((tech, techIndex) => {
-                          // Alternate between different pastel colors
-                          const bgColors = [
-                            "bg-sand-100 text-taupe-700",
-                            "bg-taupe-100 text-taupe-700",
-                            "bg-sage-100 text-sage-700",
-                          ]
-                          const colorIndex = techIndex % bgColors.length
-
-                          return (
-                            <span key={techIndex} className={`text-xs ${bgColors[colorIndex]} px-2 py-1 rounded`}>
-                              {tech}
-                            </span>
-                          )
-                        })}
-                      </div>
-                      <a
-                        href={project.githubLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center text-taupe-600 hover:text-taupe-800 transition-colors"
-                        onClick={(e) => e.stopPropagation()}
-                      >
-                        <Github className="h-4 w-4 mr-1" />
-                        <span className="text-sm">View on GitHub</span>
-                      </a>
+                  <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md hover:shadow-lg transition-all cursor-pointer hover:scale-[1.02]">
+                    <div className="flex items-center justify-center w-20 h-20 rounded-full bg-cream-100 mx-auto mb-4">
+                      {project.icon}
                     </div>
-                  </div>
-                </DialogTrigger>
-                <DialogContent className="sm:max-w-[600px] bg-cream-50">
-                  <DialogHeader>
-                    <DialogTitle className="text-2xl font-bold text-brown-800 flex items-center gap-3">
-                      {project.icon && (
-                        <span className="text-taupe-600">
-                          {React.cloneElement(project.icon, { className: "h-6 w-6" })}
+                    <h3 className="text-xl font-bold text-center mb-3 text-brown-800">{project.title}</h3>
+                    <p className="text-brown-600 text-center text-sm mb-4">{project.description}</p>
+                    <div className="flex flex-wrap justify-center gap-2 mb-4">
+                      {project.technologies.slice(0, 4).map((tech, techIndex) => (
+                        <span
+                          key={techIndex}
+                          className="px-2 py-1 bg-taupe-200 text-taupe-700 rounded-full text-xs"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                      {project.technologies.length > 4 && (
+                        <span className="px-2 py-1 bg-taupe-200 text-taupe-700 rounded-full text-xs">
+                          +{project.technologies.length - 4}
                         </span>
                       )}
-                      {project.title}
+                    </div>
+                    {project.githubLink && (
+                      <div className="text-center">
+                        <Link
+                          href={project.githubLink}
+                          target="_blank"
+                          className="inline-flex items-center gap-1 text-taupe-600 hover:text-taupe-800 text-sm"
+                          onClick={(e) => e.stopPropagation()}
+                        >
+                          <Github size={16} />
+                          <span>View on GitHub</span>
+                          <ExternalLink size={12} />
+                        </Link>
+                      </div>
+                    )}
+                  </div>
+                </DialogTrigger>
+                <DialogContent className="max-w-2xl max-h-[80vh] overflow-y-auto">
+                  <DialogHeader>
+                    <DialogTitle className="flex items-center gap-3 text-brown-800">
+                      {project.icon}
+                      <span>{project.title}</span>
                     </DialogTitle>
                   </DialogHeader>
                   <div className="mt-4">
                     <div className="flex flex-wrap gap-2 mb-4">
-                      {project.technologies.map((tech, techIndex) => {
-                        const bgColors = [
-                          "bg-sand-100 text-taupe-700",
-                          "bg-taupe-100 text-taupe-700",
-                          "bg-sage-100 text-sage-700",
-                        ]
-                        const colorIndex = techIndex % bgColors.length
-
-                        return (
-                          <span key={techIndex} className={`text-xs ${bgColors[colorIndex]} px-2 py-1 rounded`}>
-                            {tech}
-                          </span>
-                        )
-                      })}
+                      {project.technologies.map((tech, techIndex) => (
+                        <span key={techIndex} className="px-2 py-1 bg-taupe-200 text-taupe-700 rounded-full text-xs">
+                          {tech}
+                        </span>
+                      ))}
                     </div>
                     <div className="text-brown-600 whitespace-pre-line">{project.detailedDescription}</div>
-                    <div className="mt-6 flex justify-end">
-                      <a
-                        href={project.githubLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center gap-2 text-taupe-600 hover:text-taupe-800 transition-colors"
-                      >
-                        <Github className="h-5 w-5" />
-                        <span>View Project on GitHub</span>
-                        <ExternalLink className="h-4 w-4" />
-                      </a>
-                    </div>
+                    {project.githubLink && (
+                      <div className="mt-6">
+                        <Link
+                          href={project.githubLink}
+                          target="_blank"
+                          className="inline-flex items-center gap-2 text-taupe-600 hover:text-taupe-800"
+                        >
+                          <Github size={20} />
+                          <span>View on GitHub</span>
+                          <ExternalLink size={14} />
+                        </Link>
+                      </div>
+                    )}
                   </div>
                 </DialogContent>
               </Dialog>
@@ -954,63 +690,41 @@ export default function Home() {
         <section id="certifications" className="px-6 py-20 max-w-6xl mx-auto">
           <h2 className="text-4xl font-bold mb-10 text-center text-brown-800">Certifications</h2>
           <div className="space-y-8">
-            {/* Data Analytics Certifications */}
+            {/* Data Analytics & Data Science */}
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-              <h3 className="text-xl font-bold mb-4 text-brown-800 flex items-center gap-2">
-                <Database className="h-5 w-5 text-taupe-600" />
-                Data Analytics & Data Science
+              <h3 className="text-xl font-bold mb-4 text-brown-800 flex items-center gap-2 border-l-4 border-taupe-500 pl-3">
+                <Database size={20} /> Data Analytics & Data Science
               </h3>
               <div className="grid md:grid-cols-2 gap-4">
                 {certifications
                   .filter((cert) => cert.category === "Data Analytics" || cert.category === "Data Science")
                   .map((cert, index) => (
-                    <div key={index} className="border-l-4 border-taupe-400 pl-4">
-                      <h4 className="font-medium text-brown-700">{cert.title}</h4>
-                      <p className="text-sm text-brown-600">{cert.provider}</p>
-                      {cert.date && <p className="text-xs text-brown-500">{cert.date}</p>}
+                    <div key={index} className="flex justify-between items-start">
+                      <div>
+                        <p className="font-medium text-brown-700">{cert.title}</p>
+                        <p className="text-sm text-brown-500">{cert.provider}</p>
+                      </div>
+                      {cert.date && <p className="text-sm text-brown-400 whitespace-nowrap">{cert.date}</p>}
                     </div>
                   ))}
               </div>
             </div>
 
-            {/* Programming Certifications */}
+            {/* Programming & Software Development */}
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-              <h3 className="text-xl font-bold mb-4 text-brown-800 flex items-center gap-2">
-                <Code className="h-5 w-5 text-taupe-600" />
-                Programming & Software Development
+              <h3 className="text-xl font-bold mb-4 text-brown-800 flex items-center gap-2 border-l-4 border-sand-500 pl-3">
+                <Code size={20} /> Programming & Software Development
               </h3>
               <div className="grid md:grid-cols-2 gap-4">
                 {certifications
                   .filter((cert) => cert.category === "Programming")
                   .map((cert, index) => (
-                    <div key={index} className="border-l-4 border-sand-400 pl-4">
-                      <h4 className="font-medium text-brown-700">{cert.title}</h4>
-                      <p className="text-sm text-brown-600">{cert.provider}</p>
-                      {cert.date && <p className="text-xs text-brown-500">{cert.date}</p>}
-                    </div>
-                  ))}
-              </div>
-            </div>
-
-            {/* Other Certifications */}
-            <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-              <h3 className="text-xl font-bold mb-4 text-brown-800 flex items-center gap-2">
-                <Award className="h-5 w-5 text-taupe-600" />
-                Specialized Skills & Tools
-              </h3>
-              <div className="grid md:grid-cols-2 gap-4">
-                {certifications
-                  .filter(
-                    (cert) =>
-                      cert.category !== "Programming" &&
-                      cert.category !== "Data Analytics" &&
-                      cert.category !== "Data Science",
-                  )
-                  .map((cert, index) => (
-                    <div key={index} className="border-l-4 border-sage-400 pl-4">
-                      <h4 className="font-medium text-brown-700">{cert.title}</h4>
-                      <p className="text-sm text-brown-600">{cert.provider}</p>
-                      {cert.date && <p className="text-xs text-brown-500">{cert.date}</p>}
+                    <div key={index} className="flex justify-between items-start">
+                      <div>
+                        <p className="font-medium text-brown-700">{cert.title}</p>
+                        <p className="text-sm text-brown-500">{cert.provider}</p>
+                      </div>
+                      {cert.date && <p className="text-sm text-brown-400 whitespace-nowrap">{cert.date}</p>}
                     </div>
                   ))}
               </div>
@@ -1021,59 +735,78 @@ export default function Home() {
         {/* Contact Section */}
         <section id="contact" className="px-6 py-20 max-w-6xl mx-auto">
           <h2 className="text-4xl font-bold mb-10 text-center text-brown-800">Get In Touch</h2>
-          <div className="max-w-2xl mx-auto bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-            <p className="text-center mb-6 text-brown-600">
-              Feel free to reach out if you're looking to collaborate or just want to connect!
-            </p>
+          <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-8 shadow-md max-w-2xl mx-auto">
+            <div className="space-y-6">
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 rounded-full bg-taupe-200 flex items-center justify-center">
+                  <MapPin className="h-5 w-5 text-taupe-600" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-brown-800">Location</h3>
+                  <p className="text-brown-600">Boston, MA</p>
+                </div>
+              </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
-              <div className="flex items-center gap-3 text-brown-700">
-                <MapPin className="text-taupe-600" />
-                <span>Boston, MA</span>
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 rounded-full bg-taupe-200 flex items-center justify-center">
+                  <Mail className="h-5 w-5 text-taupe-600" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-brown-800">Email</h3>
+                  <Link href="mailto:ghatole.a@northeastern.edu" className="text-taupe-600 hover:text-taupe-800">
+                    ghatole.a@northeastern.edu
+                  </Link>
+                </div>
               </div>
-              <div className="flex items-center gap-3 text-brown-700">
-                <Mail className="text-taupe-600" />
-                <a href="mailto:ghatole.a@northeastern.edu" className="hover:text-taupe-700 transition-colors">
-                  ghatole.a@northeastern.edu
-                </a>
-              </div>
-              <div className="flex items-center gap-3 text-brown-700">
-                <Phone className="text-taupe-600" />
-                <a href="tel:+18573518805" className="hover:text-taupe-700 transition-colors">
-                  (857)-351-8805
-                </a>
-              </div>
-              <div className="flex items-center gap-3 text-brown-700">
-                <Github className="text-taupe-600" />
-                <a
-                  href="https://github.com/ghatoleaakruti"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-taupe-700 transition-colors"
-                >
-                  github.com/ghatoleaakruti
-                </a>
-              </div>
-            </div>
 
-            <div className="flex justify-center gap-4">
-              <Button className="rounded-full bg-taupe-500 hover:bg-taupe-600 text-white">
-                <Mail className="mr-2 h-4 w-4" /> Email Me
-              </Button>
-              <Button
-                variant="outline"
-                className="rounded-full border-sand-400 text-brown-700 hover:bg-sand-100 bg-transparent"
-                onClick={() => window.open("https://linkedin.com/in/aakruti-ghatole", "_blank")}
-              >
-                <Linkedin className="mr-2 h-4 w-4" /> LinkedIn
-              </Button>
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 rounded-full bg-taupe-200 flex items-center justify-center">
+                  <Phone className="h-5 w-5 text-taupe-600" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-brown-800">Phone</h3>
+                  <p className="text-brown-600">(857)-351-8805</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 rounded-full bg-taupe-200 flex items-center justify-center">
+                  <Linkedin className="h-5 w-5 text-taupe-600" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-brown-800">LinkedIn</h3>
+                  <Link
+                    href="https://linkedin.com/in/aakruti-ghatole"
+                    target="_blank"
+                    className="text-taupe-600 hover:text-taupe-800"
+                  >
+                    linkedin.com/in/aakruti-ghatole
+                  </Link>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 rounded-full bg-taupe-200 flex items-center justify-center">
+                  <Github className="h-5 w-5 text-taupe-600" />
+                </div>
+                <div>
+                  <h3 className="font-medium text-brown-800">GitHub</h3>
+                  <Link
+                    href="https://github.com/ghatoleaakruti"
+                    target="_blank"
+                    className="text-taupe-600 hover:text-taupe-800"
+                  >
+                    github.com/ghatoleaakruti
+                  </Link>
+                </div>
+              </div>
             </div>
           </div>
         </section>
       </main>
 
       {/* Footer */}
-      <footer className="relative z-10 px-6 py-8 text-center text-brown-500 text-sm">
+      <footer className="relative z-10 py-6 text-center text-brown-500 border-t border-cream-300">
         <p>© {new Date().getFullYear()} Aakruti Ghatole. All rights reserved.</p>
       </footer>
     </div>
