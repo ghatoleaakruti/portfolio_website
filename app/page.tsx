@@ -574,30 +574,6 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
-                  <h3 className="text-xl font-bold text-brown-800">Cyclothon Event</h3>
-                  <p className="text-brown-600">MKSSS Cummins College of Engineering for Women</p>
-                </div>
-                <p className="text-brown-500 mt-1 md:mt-0">Mar 2022 – Apr 2022</p>
-              </div>
-              <ul className="text-brown-600 list-disc pl-5 space-y-1">
-                <li>
-                  Took the lead in organizing and executing the cyclothon event as part of the technical fest at Cummins
-                  College of Engineering for Women.
-                </li>
-                <li>
-                  Oversaw the management of volunteers and participants, ensuring their involvement and coordination
-                  before and during the event.
-                </li>
-                <li>
-                  Managed the procurement of necessary materials for the event, liaising with vendors and college
-                  committees to acquire the required supplies.
-                </li>
-              </ul>
-            </div>
-
-            <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
-              <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
-                <div>
                   <h3 className="text-xl font-bold text-brown-800">
                     Siemens Mainstream Engineering Family Day Event 2023
                   </h3>
