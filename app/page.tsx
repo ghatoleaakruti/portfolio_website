@@ -594,37 +594,14 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
-                  <h3 className="text-xl font-bold text-brown-800">Leadership Roles</h3>
+                  <h3 className="text-xl font-bold text-brown-800">Leadership Volunteer</h3>
                   <p className="text-brown-600">Youth India Foundation</p>
                 </div>
                 <p className="text-brown-500 mt-1 md:mt-0">Jul 2020 – Mar 2021</p>
               </div>
-              <div className="space-y-3">
-                <div>
-                  <h4 className="font-medium text-brown-700">
-                    Assistant National Event Planning Team (Jan 2021 – Mar 2021)
-                  </h4>
-                  <ul className="text-brown-600 list-disc pl-5 text-sm">
-                    <li>Coordinated planning and execution of events on a national level.</li>
-                  </ul>
-                </div>
-                <div>
-                  <h4 className="font-medium text-brown-700">
-                    Vice President Maharashtra Outreach (Dec 2020 – Jan 2021)
-                  </h4>
-                  <ul className="text-brown-600 list-disc pl-5 text-sm">
-                    <li>Approached colleges in Maharashtra to promote foundation goals and gain new participants.</li>
-                    <li>Managed selection, onboarding, and team allocation of new joiners.</li>
-                  </ul>
-                </div>
-                <div>
-                  <h4 className="font-medium text-brown-700">Management Team Head (Oct 2020 – Dec 2020)</h4>
-                  <ul className="text-brown-600 list-disc pl-5 text-sm">
-                    <li>Coordinated with team members for smooth planning and execution of events.</li>
-                    <li>Assisted in searching for sponsors and participants for events.</li>
-                  </ul>
-                </div>
-              </div>
+              <p className="text-brown-600">
+                Served in multiple leadership roles including Assistant National Event Planning Team and Vice President of Maharashtra Outreach, coordinating statewide college outreach across 50+ institutions and supporting national-level event planning and execution.
+              </p>
             </div>
           </div>
         </section>
