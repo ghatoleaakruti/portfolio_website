@@ -522,36 +522,31 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
-                  <h3 className="text-xl font-bold text-brown-800">Senator</h3>
-                  <p className="text-brown-600">Graduate Student Government, Northeastern University</p>
+                  <h3 className="text-xl font-bold text-brown-800">Senator, Programs & Operations</h3>
+                  <p className="text-brown-600">Graduate Student Government — Northeastern University</p>
                 </div>
                 <p className="text-brown-500 mt-1 md:mt-0">Feb 2025 – Present</p>
               </div>
+              <p className="text-brown-600 mb-3">
+                Serving as a Programs & Operations Senator, contributing to graduate student community building through event planning, operational support, and campus governance at Northeastern University.
+              </p>
               <ul className="text-brown-600 list-disc pl-5 space-y-1">
                 <li>
-                  Serving as a Senator in the Programs and Operations department, contributing to enhancing graduate student
-                  experience through strategic event planning, financial oversight, and cross-functional collaboration.
+                  Coordinated and supported 7+ GSG events including Five Minute Mixer, Graduate Masquerade, Pawsitive Vibes Only, Career Week, Fall Brunch, Murder Mystery, and Impact Symposium — spanning networking, wellness, and professional development
                 </li>
                 <li>
-                  Led the planning and execution of the "Pawsitive Vibes Only" wellness event, coordinating with
-                  university departments to deliver mental health support activities and student engagement initiatives.
+                  Led planning and execution of large-scale events, managing logistics, outreach, cross-team communication, and on-site coordination for 100+ graduate students
                 </li>
                 <li>
-                  Managed event budgets and prepared detailed expense reports, ensuring alignment with university
-                  reimbursement and compliance procedures.
+                  Contributed to GSG governance by interviewing and selecting prospective senators for Spring 2026 recruitment cycle
                 </li>
                 <li>
-                  Supported large-scale community events including Career Week and the Masquerade Ball, assisting with
-                  logistics, communications, and on-ground execution.
-                </li>
-                <li>
-                  Collaborated with fellow senators to represent student interests, provide feedback on academic
-                  initiatives, and support resource allocation discussions in governance meetings.
+                  Managed expense reports, reimbursements, and budget tracking across multiple campus events ensuring compliance with university finance policies
                 </li>
               </ul>
               <div className="mt-4 pt-4 border-t border-brown-300">
                 <p className="text-brown-700">
-                  <strong>Achievements:</strong> Senator of the Month (OCT 2025)
+                  <strong>Recognized as Senator of the Month — October 2025</strong> for active participation and leadership in graduate student initiatives
                 </p>
               </div>
             </div>
