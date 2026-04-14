@@ -34,6 +34,36 @@ export default function Home() {
   // Projects data
   const projects = [
     {
+      title: "Cloud-Native Web Application | CSYE 6225",
+      description:
+        "Production-grade cloud-native web application built end-to-end on AWS — RESTful API with NestJS/TypeScript and PostgreSQL, event-driven email verification via SNS, full infrastructure via Terraform IaC, and zero-downtime CI/CD.",
+      detailedDescription:
+        "Production-grade cloud-native web application built end-to-end on AWS. Key features include:\n\n- RESTful API with NestJS/TypeScript and PostgreSQL backend\n- Event-driven email verification via SNS → Lambda → Mailgun\n- Full infrastructure provisioned via Terraform IaC across DEV and DEMO accounts\n- Zero-downtime CI/CD with GitHub Actions and Packer AMI builds\n- Security-first architecture with KMS encryption, IAM least-privilege, and HTTPS via ACM + ALB",
+      technologies: ["NestJS", "TypeScript", "PostgreSQL", "AWS", "Terraform", "Packer", "GitHub Actions", "Docker", "Lambda", "SNS", "DynamoDB", "KMS"],
+      icon: <Code className="h-12 w-12 text-taupe-600" />,
+      githubLink: "https://github.com/ghatoleaakruti",
+    },
+    {
+      title: "Text-to-SQL Fine-Tuning",
+      description:
+        "Fine-tuned language models for natural language to SQL query generation, enabling non-technical users to query databases using plain English.",
+      detailedDescription:
+        "A machine learning project focused on fine-tuning language models to convert natural language queries into SQL statements. Key features include:\n\n- Fine-tuned transformer models for text-to-SQL conversion\n- Trained on benchmark datasets for SQL query generation\n- Implemented evaluation metrics for query accuracy\n- Built inference pipeline for real-time query generation\n- Optimized model performance for complex nested queries",
+      technologies: ["Python", "PyTorch", "Transformers", "SQL", "NLP", "Fine-Tuning"],
+      icon: <Database className="h-12 w-12 text-taupe-600" />,
+      githubLink: "https://github.com/ghatoleaakruti",
+    },
+    {
+      title: "Denoising Diffusion Probabilistic Model (DDPM)",
+      description:
+        "Built a DDPM entirely from scratch in PyTorch trained on CIFAR-10 — implementing the full forward noising process, U-Net architecture, and reverse diffusion sampling pipeline.",
+      detailedDescription:
+        "Built a Denoising Diffusion Probabilistic Model (DDPM) entirely from scratch in PyTorch, trained on CIFAR-10. Key features include:\n\n- Implemented the full forward noising process with configurable noise schedules\n- Built U-Net denoising architecture from scratch with attention mechanisms\n- Developed reverse diffusion sampling pipeline to generate images from random noise\n- No pre-trained weights or HuggingFace pipelines — built to understand the core mechanics behind Stable Diffusion and DALL-E\n- Trained and evaluated on CIFAR-10 dataset for image generation",
+      technologies: ["PyTorch", "Diffusion Models", "U-Net", "Computer Vision", "Python", "Deep Learning"],
+      icon: <Code className="h-12 w-12 text-taupe-600" />,
+      githubLink: "https://github.com/ghatoleaakruti",
+    },
+    {
       title: "Tesla Stock Return Prediction & Quant Trading Strategy",
       description:
         "End-to-end quantitative trading strategy for Tesla using Python with regression and ensemble models, achieving superior Sharpe ratio and lowest drawdown compared to benchmarks.",
@@ -42,26 +72,6 @@ export default function Home() {
       technologies: ["Python", "Pandas", "NumPy", "Scikit-Learn", "Feature Engineering", "Machine Learning"],
       icon: <LineChart className="h-12 w-12 text-taupe-600" />,
       githubLink: "https://github.com/ghatoleaakruti/tesla_trading_strategy",
-    },
-    {
-      title: "Decentralized Token Analytics Dashboard (In Progress)",
-      description:
-        "Modular backend analytics system tracking ERC-20 tokens with agentic workflows, built using FastAPI and AWS serverless architecture. Expected completion May 2026.",
-      detailedDescription:
-        "A comprehensive decentralized token analytics platform currently in active development. The system provides real-time intelligence on ERC-20 tokens through a scalable serverless architecture. Key features include:\n\n- Building a modular, autonomous analytics system tracking 50+ ERC-20 tokens with agentic workflows\n- Developing scalable REST APIs using FastAPI deployed via AWS Lambda + API Gateway\n- Provisioning infrastructure with Terraform for automated serverless deployments\n- Designing event-driven pipelines and CI/CD with GitHub Actions\n- Integrating secure React frontend for interactive token intelligence and agent monitoring",
-      technologies: ["Python", "FastAPI", "AWS Lambda", "API Gateway", "DynamoDB", "Terraform", "GitHub Actions"],
-      icon: <Bitcoin className="h-12 w-12 text-taupe-600" />,
-      githubLink: null,
-    },
-    {
-      title: "Healthcare Management System",
-      description:
-        "SQL stored procedures for patient records, staff schedules, and administrative tasks with column-level encryption and Power BI dashboards.",
-      detailedDescription:
-        "A comprehensive healthcare management system designed to streamline patient record management, staff scheduling, and administrative tasks. The system utilizes SQL stored procedures with column-level encryption to ensure data security and compliance with healthcare regulations. Key features include:\n\n- Patient record management with secure access controls\n- Staff scheduling and resource allocation\n- Administrative task automation\n- Power BI dashboards for data visualization and analytics\n- Encrypted data storage for sensitive patient information\n- Role-based access control for different user types",
-      technologies: ["SQL", "Power BI", "Python", "GUI"],
-      icon: <Database className="h-12 w-12 text-taupe-600" />,
-      githubLink: "https://github.com/ghatoleaakruti/DMDD_Project",
     },
     {
       title: "Mean Reversion Strategy on S&P 500 Stocks",
@@ -74,13 +84,14 @@ export default function Home() {
       githubLink: "https://github.com/ghatoleaakruti/Mean_Reversion_Strategy",
     },
     {
-      title: "Cross Border Organ Donation System",
-      description: "Java-based approval tracking dashboard with email notification systems using Java Mail API.",
+      title: "Healthcare Management System",
+      description:
+        "SQL stored procedures for patient records, staff schedules, and administrative tasks with column-level encryption and Power BI dashboards.",
       detailedDescription:
-        "A critical healthcare application designed to facilitate and streamline cross-border organ donation processes. The system provides comprehensive tracking of organ availability, matching, and approval workflows across different healthcare systems and countries. Key features include:\n\n- Java-based approval tracking dashboard for real-time status monitoring\n- Automated email notification system using Java Mail API for timely alerts\n- Multi-level approval workflow with role-based permissions\n- Integration with hospital systems for patient data synchronization\n- Secure data transmission protocols for sensitive medical information\n- Reporting and analytics for process optimization\n- Mobile-responsive interface for on-the-go access by medical professionals",
-      technologies: ["Java", "Swing", "SQL", "API"],
-      icon: <Heart className="h-12 w-12 text-taupe-600" />,
-      githubLink: "https://github.com/codexvala-da/Organ-Donation-Management-and-Collaboration-Platform",
+        "A comprehensive healthcare management system designed to streamline patient record management, staff scheduling, and administrative tasks. The system utilizes SQL stored procedures with column-level encryption to ensure data security and compliance with healthcare regulations. Key features include:\n\n- Patient record management with secure access controls\n- Staff scheduling and resource allocation\n- Administrative task automation\n- Power BI dashboards for data visualization and analytics\n- Encrypted data storage for sensitive patient information\n- Role-based access control for different user types",
+      technologies: ["SQL", "Power BI", "Python", "GUI"],
+      icon: <Database className="h-12 w-12 text-taupe-600" />,
+      githubLink: "https://github.com/ghatoleaakruti/DMDD_Project",
     },
   ]
 
