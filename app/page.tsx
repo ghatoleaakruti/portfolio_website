@@ -54,12 +54,12 @@ export default function Home() {
       githubLink: "https://github.com/ghatoleaakruti",
     },
     {
-      title: "Denoising Diffusion Probabilistic Model (DDPM)",
+      title: "Generative AI Inference Pipeline",
       description:
-        "Built a DDPM entirely from scratch in PyTorch trained on CIFAR-10 — implementing the full forward noising process, U-Net architecture, and reverse diffusion sampling pipeline.",
+        "Built a Denoising Diffusion Probabilistic Model (DDPM) from scratch in PyTorch — 62.7M parameter U-Net trained on CIFAR-10, plus a backend inference pipeline benchmarking distilled diffusion models for 13× faster inference.",
       detailedDescription:
-        "Built a Denoising Diffusion Probabilistic Model (DDPM) entirely from scratch in PyTorch, trained on CIFAR-10. Key features include:\n\n- Implemented the full forward noising process with configurable noise schedules\n- Built U-Net denoising architecture from scratch with attention mechanisms\n- Developed reverse diffusion sampling pipeline to generate images from random noise\n- No pre-trained weights or HuggingFace pipelines — built to understand the core mechanics behind Stable Diffusion and DALL-E\n- Trained and evaluated on CIFAR-10 dataset for image generation",
-      technologies: ["PyTorch", "Diffusion Models", "U-Net", "Computer Vision", "Python", "Deep Learning"],
+        "Built a Denoising Diffusion Probabilistic Model (DDPM) from scratch in PyTorch — no pre-trained weights, no HuggingFace pipelines. Key highlights include:\n\n- Implemented a 62.7M parameter U-Net with sinusoidal timestep embeddings and EMA weight averaging\n- Trained on CIFAR-10 for 500 epochs; loss converged from 1.0 → 0.05\n- Generated images from pure Gaussian noise with recognizable structure and correct color palettes\n- Surveyed 6 foundational papers across consistency distillation, adversarial diffusion distillation, and distribution matching distillation\n- Benchmarked SDXL-Turbo and LCM on a T4 GPU — 13× inference speedup over standard SDXL at 0.79s per image\n- Backend inference pipeline (in progress): async Kafka pub/sub, Redis caching, PostgreSQL job history, S3 storage, Dockerized with GitHub Actions CI/CD and AWS deployment",
+      technologies: ["PyTorch", "FastAPI", "Kafka", "Redis", "PostgreSQL", "Docker", "AWS", "HuggingFace", "Python"],
       icon: <Code className="h-12 w-12 text-taupe-600" />,
       githubLink: "https://github.com/ghatoleaakruti",
     },
@@ -240,11 +240,9 @@ export default function Home() {
       <main className="relative z-10">
         <section className="px-6 py-20 md:py-32 max-w-6xl mx-auto">
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
-            <span className="text-brown-800">Hello I'm</span>
+            <span className="text-brown-800">Hello I&apos;m</span>
             <br />
-            <span className="bg-gradient-to-r from-taupe-600 to-sand-500 text-transparent bg-clip-text">
-              Aakruti Ghatole
-            </span>
+            <span className="text-taupe-600">Aakruti Ghatole</span>
           </h1>
           <p className="text-lg md:text-xl max-w-2xl mb-6 text-brown-600">
             Software Engineer | Python · C++ · Cloud Systems | MS Information Systems @ Northeastern
@@ -292,13 +290,13 @@ export default function Home() {
         {/* About Section */}
         <section id="about" className="px-6 py-20 max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-10 items-center">
-            <div className="relative aspect-square max-w-md mx-auto md:mx-0 overflow-hidden rounded-lg shadow-md">
+            <div className="relative aspect-square w-full max-w-sm mx-auto md:mx-0 overflow-hidden rounded-lg shadow-md">
               <Image
                 src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_0191-dYkrwd9tlgdqStypPyU6gmjHCLcceM.jpeg"
                 alt="Aakruti Ghatole"
-                width={400}
-                height={400}
-                className="object-cover object-top"
+                fill
+                sizes="(max-width: 768px) 100vw, 384px"
+                className="object-cover object-center"
                 priority
               />
             </div>
@@ -398,7 +396,7 @@ export default function Home() {
                         <div className="space-y-2">
                           <div className="text-sm">
                             <span className="font-medium">Google Data Analytics Professional Certificate</span>
-                            <span className="text-brown-500"> - In Progress (2024-2025)</span>
+                            <span className="text-brown-500"> - Google (Nov 2024 – Feb 2025)</span>
                           </div>
                           <div className="text-sm">
                             <span className="font-medium">Advanced C++ Programming</span>
@@ -530,6 +528,29 @@ export default function Home() {
         <section id="volunteering" className="px-6 py-20 max-w-6xl mx-auto">
           <h2 className="text-4xl font-bold mb-10 text-center text-brown-800">Volunteering & Leadership</h2>
           <div className="space-y-8">
+            <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
+              <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                <div>
+                  <h3 className="text-xl font-bold text-brown-800">Vice President of Technology</h3>
+                  <p className="text-brown-600">Graduate Student Government — Northeastern University</p>
+                </div>
+                <p className="text-brown-500 mt-1 md:mt-0">May 2026 – Present</p>
+              </div>
+              <p className="text-brown-600 mb-3">
+                Elected as VP of Technology for the 2026–2027 term, leading technology initiatives for the graduate student body at Northeastern University. Responsible for evaluating and modernizing GSG&apos;s internal tools and systems, and for building student-facing technology that improves access to graduate resources and programming.
+              </p>
+              <ul className="text-brown-600 list-disc pl-5 space-y-1">
+                <li>
+                  Leading technology strategy for GSG, overseeing internal tooling, digital infrastructure, and student-facing systems serving the Northeastern graduate community
+                </li>
+                <li>
+                  Identifying opportunities to modernize how GSG operates — from communications and event coordination to data and resource accessibility
+                </li>
+                <li>
+                  Building on two semesters as a Programs & Operations Senator to bring both operational context and technical perspective to the executive board
+                </li>
+              </ul>
+            </div>
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
