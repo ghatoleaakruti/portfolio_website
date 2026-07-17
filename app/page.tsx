@@ -54,12 +54,12 @@ export default function Home() {
       githubLink: "https://github.com/ghatoleaakruti",
     },
     {
-      title: "Denoising Diffusion Probabilistic Model (DDPM)",
+      title: "Generative AI Inference Pipeline",
       description:
-        "Built a DDPM entirely from scratch in PyTorch trained on CIFAR-10 — implementing the full forward noising process, U-Net architecture, and reverse diffusion sampling pipeline.",
+        "Built a Denoising Diffusion Probabilistic Model (DDPM) from scratch in PyTorch — 62.7M parameter U-Net trained on CIFAR-10, plus a backend inference pipeline benchmarking distilled diffusion models for 13× faster inference.",
       detailedDescription:
-        "Built a Denoising Diffusion Probabilistic Model (DDPM) entirely from scratch in PyTorch, trained on CIFAR-10. Key features include:\n\n- Implemented the full forward noising process with configurable noise schedules\n- Built U-Net denoising architecture from scratch with attention mechanisms\n- Developed reverse diffusion sampling pipeline to generate images from random noise\n- No pre-trained weights or HuggingFace pipelines — built to understand the core mechanics behind Stable Diffusion and DALL-E\n- Trained and evaluated on CIFAR-10 dataset for image generation",
-      technologies: ["PyTorch", "Diffusion Models", "U-Net", "Computer Vision", "Python", "Deep Learning"],
+        "Built a Denoising Diffusion Probabilistic Model (DDPM) from scratch in PyTorch — no pre-trained weights, no HuggingFace pipelines. Key highlights include:\n\n- Implemented a 62.7M parameter U-Net with sinusoidal timestep embeddings and EMA weight averaging\n- Trained on CIFAR-10 for 500 epochs; loss converged from 1.0 → 0.05\n- Generated images from pure Gaussian noise with recognizable structure and correct color palettes\n- Surveyed 6 foundational papers across consistency distillation, adversarial diffusion distillation, and distribution matching distillation\n- Benchmarked SDXL-Turbo and LCM on a T4 GPU — 13× inference speedup over standard SDXL at 0.79s per image\n- Backend inference pipeline (in progress): async Kafka pub/sub, Redis caching, PostgreSQL job history, S3 storage, Dockerized with GitHub Actions CI/CD and AWS deployment",
+      technologies: ["PyTorch", "FastAPI", "Kafka", "Redis", "PostgreSQL", "Docker", "AWS", "HuggingFace", "Python"],
       icon: <Code className="h-12 w-12 text-taupe-600" />,
       githubLink: "https://github.com/ghatoleaakruti",
     },
