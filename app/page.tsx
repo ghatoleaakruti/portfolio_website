@@ -533,6 +533,29 @@ export default function Home() {
             <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
               <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                 <div>
+                  <h3 className="text-xl font-bold text-brown-800">Vice President of Technology</h3>
+                  <p className="text-brown-600">Graduate Student Government — Northeastern University</p>
+                </div>
+                <p className="text-brown-500 mt-1 md:mt-0">May 2026 – Present</p>
+              </div>
+              <p className="text-brown-600 mb-3">
+                Elected as VP of Technology for the 2026–2027 term, leading technology initiatives for the graduate student body at Northeastern University. Responsible for evaluating and modernizing GSG&apos;s internal tools and systems, and for building student-facing technology that improves access to graduate resources and programming.
+              </p>
+              <ul className="text-brown-600 list-disc pl-5 space-y-1">
+                <li>
+                  Leading technology strategy for GSG, overseeing internal tooling, digital infrastructure, and student-facing systems serving the Northeastern graduate community
+                </li>
+                <li>
+                  Identifying opportunities to modernize how GSG operates — from communications and event coordination to data and resource accessibility
+                </li>
+                <li>
+                  Building on two semesters as a Programs & Operations Senator to bring both operational context and technical perspective to the executive board
+                </li>
+              </ul>
+            </div>
+            <div className="bg-cream-200/80 backdrop-blur-sm rounded-lg p-6 shadow-md">
+              <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                <div>
                   <h3 className="text-xl font-bold text-brown-800">Senator, Programs & Operations</h3>
                   <p className="text-brown-600">Graduate Student Government — Northeastern University</p>
                 </div>
