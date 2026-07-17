@@ -240,11 +240,9 @@ export default function Home() {
       <main className="relative z-10">
         <section className="px-6 py-20 md:py-32 max-w-6xl mx-auto">
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
-            <span className="text-brown-800">Hello I'm</span>
+            <span className="text-brown-800">Hello I&apos;m</span>
             <br />
-            <span className="bg-gradient-to-r from-taupe-600 to-sand-500 text-transparent bg-clip-text">
-              Aakruti Ghatole
-            </span>
+            <span className="text-taupe-600">Aakruti Ghatole</span>
           </h1>
           <p className="text-lg md:text-xl max-w-2xl mb-6 text-brown-600">
             Software Engineer | Python · C++ · Cloud Systems | MS Information Systems @ Northeastern
@@ -292,13 +290,13 @@ export default function Home() {
         {/* About Section */}
         <section id="about" className="px-6 py-20 max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-10 items-center">
-            <div className="relative aspect-square max-w-md mx-auto md:mx-0 overflow-hidden rounded-lg shadow-md">
+            <div className="relative aspect-square w-full max-w-sm mx-auto md:mx-0 overflow-hidden rounded-lg shadow-md">
               <Image
                 src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_0191-dYkrwd9tlgdqStypPyU6gmjHCLcceM.jpeg"
                 alt="Aakruti Ghatole"
-                width={400}
-                height={400}
-                className="object-cover object-top"
+                fill
+                sizes="(max-width: 768px) 100vw, 384px"
+                className="object-cover object-center"
                 priority
               />
             </div>
@@ -398,7 +396,7 @@ export default function Home() {
                         <div className="space-y-2">
                           <div className="text-sm">
                             <span className="font-medium">Google Data Analytics Professional Certificate</span>
-                            <span className="text-brown-500"> - In Progress (2024-2025)</span>
+                            <span className="text-brown-500"> - Google (Nov 2024 – Feb 2025)</span>
                           </div>
                           <div className="text-sm">
                             <span className="font-medium">Advanced C++ Programming</span>
